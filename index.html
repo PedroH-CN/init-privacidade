@@ -39,8 +39,8 @@
 <h2>Localização aproximada, cidade e clima</h2>
 <p>Você pode permitir localização aproximada ou escolher uma cidade fixa. O init não pede localização precisa nem permissão de localização em segundo plano. O último clima e a cidade fixa escolhida ficam salvos no aparelho.</p>
 <p>A previsão é consultada diretamente por HTTPS em api.met.no, da MET Norway. A consulta envia latitude e longitude arredondadas a duas casas decimais, da localização aproximada ou da cidade escolhida. O serviço também recebe o IP da conexão e um identificador do app com versão e link público. Não enviamos nome, hábitos, mensagens nem dados de saúde nessa consulta.</p>
-<p>Para buscar cidades, o init passa o nome digitado ao Geocoder do Android. Para descobrir o nome da cidade atual, passa a localização aproximada fornecida pelo Android, antes do arredondamento usado na MET Norway. O Geocoder pode consultar um provedor externo conforme o aparelho; esse provedor recebe a consulta e dados de conexão conforme suas próprias regras.</p>
-<p>As <a href="https://api.met.no/doc/TermsOfService">condições da MET Norway</a> informam que IP e coordenadas das consultas são registrados em seus logs. Não prometemos consultas anônimas nem apagar todos esses dados assim que a previsão chega. Esconder a peça de clima interrompe novas buscas da previsão pela tela inicial; buscas manuais de cidade ainda usam o Geocoder.</p>
+<p>A busca de cidades e o nome da cidade atual usam uma lista que vem dentro do init. O nome que você digita não sai do aparelho. A lista é um resumo dos dados do <a href="https://www.geonames.org/">GeoNames</a>, sob a licença <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+<p>As <a href="https://api.met.no/doc/TermsOfService">condições da MET Norway</a> informam que IP e coordenadas das consultas são registrados em seus logs. Não prometemos consultas anônimas nem apagar todos esses dados assim que a previsão chega. Esconder a peça de clima interrompe novas buscas da previsão pela tela inicial.</p>
 <p>Dados meteorológicos: MET Norway, sob <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. O init adapta a previsão para exibição, incluindo arredondamento de temperaturas e agrupamento das condições. <a href="https://api.met.no/doc/License">Licença e créditos da fonte</a>.</p>
 </section>
 <section>
@@ -79,11 +79,11 @@
 </section>
 <section>
 <h2>Com quem os dados são compartilhados</h2>
-<p>Não vendemos dados nem os enviamos para publicidade ou analytics. As consultas de clima transmitem dados à MET Norway e ao provedor do Geocoder. Fora disso, o init não envia automaticamente seu histórico ao desenvolvedor. Respostas a mensagens, arquivos que você exporta ou compartilha e cópias do sistema seguem as escolhas e serviços explicados acima.</p>
+<p>Não vendemos dados nem os enviamos para publicidade ou analytics. As consultas de clima transmitem dados à MET Norway. Fora disso, o init não envia automaticamente seu histórico ao desenvolvedor. Respostas a mensagens, arquivos que você exporta ou compartilha e cópias do sistema seguem as escolhas e serviços explicados acima.</p>
 </section>
 <section>
 <h2>Segurança e conservação</h2>
-<p>Banco, preferências, registros e relatos usam o armazenamento privado do app, protegido pelos controles do Android. O init não acrescenta criptografia própria a esses arquivos ou ao JSON exportado. A consulta direta à MET Norway usa HTTPS; a comunicação interna do Geocoder depende do provedor do Android. Proteja o bloqueio do aparelho e os arquivos exportados. Nenhuma proteção elimina todos os riscos.</p>
+<p>Banco, preferências, registros e relatos usam o armazenamento privado do app, protegido pelos controles do Android. O init não acrescenta criptografia própria a esses arquivos ou ao JSON exportado. A consulta à MET Norway usa HTTPS, uma conexão criptografada. Proteja o bloqueio do aparelho e os arquivos exportados. Nenhuma proteção elimina todos os riscos.</p>
 <p>O histórico permanece até você apagar os dados; alguns dados temporários desaparecem ao encerrar o processo. Relatos ficam locais até a limpeza dos dados. Cópias externas têm os prazos do serviço escolhido.</p>
 </section>
 <section>

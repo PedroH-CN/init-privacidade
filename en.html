@@ -39,8 +39,8 @@
 <h2>Approximate location, city and weather</h2>
 <p>You can allow approximate location or choose a fixed city. init does not request precise location or background location permission. The latest weather and your chosen fixed city are saved on your device.</p>
 <p>Forecasts are requested directly over HTTPS from api.met.no, operated by MET Norway. Requests send latitude and longitude rounded to two decimal places, from your approximate location or chosen city. The service also receives your connection's IP address and an app identifier with its version and public link. We do not send your name, habits, messages or health data in this request.</p>
-<p>To search for cities, init passes the name you enter to Android's Geocoder. To find your current city's name, it passes the approximate location supplied by Android, before the rounding used for MET Norway. Geocoder may query an external provider depending on your device; that provider receives the query and connection data under its own rules.</p>
-<p><a href="https://api.met.no/doc/TermsOfService">MET Norway’s terms</a> state that request IP addresses and coordinates are logged. We do not promise anonymous requests or deletion of all this data as soon as the forecast arrives. Hiding the weather component stops new forecast requests from the home screen; manual city searches still use Geocoder.</p>
+<p>City search and the name of your current city use a list that comes inside init. The name you type does not leave your device. The list is a shortened version of data from <a href="https://www.geonames.org/">GeoNames</a>, under the <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> license.</p>
+<p><a href="https://api.met.no/doc/TermsOfService">MET Norway’s terms</a> state that request IP addresses and coordinates are logged. We do not promise anonymous requests or deletion of all this data as soon as the forecast arrives. Hiding the weather component stops new forecast requests from the home screen.</p>
 <p>Weather data: MET Norway, licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. init adapts the forecast for display, including rounding temperatures and grouping conditions. <a href="https://api.met.no/doc/License">Source license and credits</a>.</p>
 </section>
 <section>
@@ -79,11 +79,11 @@
 </section>
 <section>
 <h2>Who data is shared with</h2>
-<p>We do not sell data or send it for advertising or analytics. Weather requests transmit data to MET Norway and the Geocoder provider. Otherwise, init does not automatically send your history to the developer. Message replies, files you export or share and system backups follow the choices and services explained above.</p>
+<p>We do not sell data or send it for advertising or analytics. Weather requests transmit data to MET Norway. Otherwise, init does not automatically send your history to the developer. Message replies, files you export or share and system backups follow the choices and services explained above.</p>
 </section>
 <section>
 <h2>Security and retention</h2>
-<p>The database, preferences, logs and reports use the app's private storage, protected by Android's controls. init adds no encryption of its own to these files or exported JSON. Direct MET Norway requests use HTTPS; Geocoder's internal communication depends on the Android provider. Protect your device lock and exported files. No protection eliminates every risk.</p>
+<p>The database, preferences, logs and reports use the app's private storage, protected by Android's controls. init adds no encryption of its own to these files or exported JSON. MET Norway requests use HTTPS, an encrypted connection. Protect your device lock and exported files. No protection eliminates every risk.</p>
 <p>History remains until you delete the app's data; some temporary data disappears when the process ends. Reports remain locally until data is cleared. External copies follow the chosen service's retention periods.</p>
 </section>
 <section>
